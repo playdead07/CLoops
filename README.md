@@ -62,7 +62,7 @@ The `cloops.microservices` Python package is not on PyPI. This repo includes a s
 
 ## Testing
 
-Test the service using NATS CLI:
+Test the service using NATS CLI: **NAT CLI MUST BE INSTALLED ON SYSTEM**
 
 ```bash
 nats request ip.geolocation '{"ip": "8.8.8.8"}' | jq

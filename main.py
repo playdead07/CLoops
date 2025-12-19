@@ -61,4 +61,6 @@ async def handle_ip_geolocation(msg):
 
 
 if __name__ == "__main__":
-    service.start()
+    import asyncio
+    asyncio.run(service.start())
+
